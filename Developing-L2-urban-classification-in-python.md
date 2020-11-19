@@ -2,7 +2,7 @@ The L1 urban classification has three levels of urban classification:
 1. High density urban (HD) -  minimum population density 1500/km2, total settlement population: 50000
 2. Urban clusters (Urban) - minimum population density 300/km2, total settlement population: 5000
 
-This classification is taken further in the [DEGURBA classification](https://ghsl.jrc.ec.europa.eu/degurbaDefinitions.php) (L2):
+This classification is taken further in the [DEGURBA classification](https://ghsl.jrc.ec.europa.eu/degurbaDefinitions.php) (L2). Details on the complete methodology can be [found here](https://ec.europa.eu/eurostat/documents/10186/11395216/DEGURBA-manual.pdf/3a6bab6a-3fb1-4261-ad5b-e604cb67dc0d):
 
 |Class|Name|Pop Density|Total Pop|Distance|Notes|
 |---|----|-----------|---------|--------|-----|
