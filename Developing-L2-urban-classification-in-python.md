@@ -10,9 +10,9 @@ This classification is taken further in the [DEGURBA classification](https://ghs
 |23|Urban cluster, town, dense urban cluster|>1500|>5000| | not type 30|
 |22|Urban cluster, town, semidense urban cluster|>300|>5000| farther than 3km from 23 or another 22 |  |
 |21|Urban cluster, suburb|>300|>5000| within 3km of 23 or another 22 | |
-|13|Urban Centre|300|>500, <5000| | |
-|12|Urban Centre|50| | | |
-|11|Urban Centre|remainder| | | |
+|13|Rural cluster|300|>500, <5000| | |
+|12|Low density|50| | | |
+|11|Very low density|remainder| | | |
 
 # Concerns with code
 
