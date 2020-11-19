@@ -22,7 +22,9 @@ When exploring the results and the original data, there are a number of question
 
 1. The comparison between the datasets at 1km are very similar. There are a couple issues, but before I go digging into the reasons, I want to make sure I am working on the correct data. **Could you let me know where the authoritarian population and GHS-SMOD data can be downloaded**?
 2. The issues in the python code seem to mostly be related to the distance calculations for classes 21 and 22. As I play around with the code, I wonder how you deal with queen's case contiguity when calculating distances.
-
+### GHS SMOD Original
 ![GHS SMOD original data produced by EC](https://github.com/worldbank/GOST_Urban/blob/main/Documents/ACCRA_GHSSMOD_Original.png)
+### GHS SMOD produced from Python code at 1km
 ![GHS SMOD produced from Python code at 1km](https://github.com/worldbank/GOST_Urban/blob/main/Documents/ACCRA_GHSSMOD_Python_1K.png)
+### GHS SMOD produced from Python code at 250m
 ![GHS SMOD produced from Python at 250m](https://github.com/worldbank/GOST_Urban/blob/main/Documents/ACCRA_GHSSMOD_Python_250m.png)
