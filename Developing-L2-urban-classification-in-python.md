@@ -18,6 +18,11 @@ This classification is taken further in the [DEGURBA classification](https://ghs
 
 The DEGURBA code has been [replicated in python](https://github.com/worldbank/GOST_Urban/blob/main/src/UrbanRaster.py#L40); the results are very similar, although not perfect. Note that this analysis relies solely on the population grid, it does not consider the built-area dataset. This is a decision made both to simplify the code, and to simplify replication.
 
-When exploring the results and the original data, there are a number of questions that arise.
+When exploring the results and the original data, there are a number of questions that arise, see the comparison of three maps below
 
-1. 
+1. The comparison between the datasets at 1km are very similar. There are a couple issues, but before I go digging into the reasons, I want to make sure I am working on the correct data. **Could you let me know where the authoritarian population and GHS-SMOD data can be downloaded**?
+2. The issues in the python code seem to mostly be related to the distance calculations for classes 21 and 22. As I play around with the code, I wonder how you deal with queen's case contiguity when calculating distances.
+
+![GHS SMOD original data produced by EC](https://github.com/worldbank/GOST_Urban/blob/main/Documents/ACCRA_GHSSMOD_Original.png)
+![GHS SMOD produced from Python code at 1km](https://github.com/worldbank/GOST_Urban/blob/main/Documents/ACCRA_GHSSMOD_Python_1K.png)
+![GHS SMOD produced from Python at 250m](https://github.com/worldbank/GOST_Urban/blob/main/Documents/ACCRA_GHSSMOD_Python_250m.png)
