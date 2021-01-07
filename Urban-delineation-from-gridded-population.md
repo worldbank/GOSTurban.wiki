@@ -7,6 +7,12 @@ Two thresholds are applied to create two levels of urban clusters:
 **Urban** - Minimum population density of  300 people/km2, total settlement population of 5000  
 **Urban HD** - Minimum population density of 1500 people/km2, total settlement population of 50000
 
+[Tutorials for implementation can be found here](https://github.com/worldbank/GOST_Urban/tree/main/Notebooks/Tutorials)
+
+# Example
+![Population density along atlantic coast of USA](https://github.com/worldbank/GOST_Urban/blob/main/data/tutorial_data/Maps/Population_Density_AtlanticCoast.png)
+![Population density with urban definitions along US atlantic coast ](https://github.com/worldbank/GOST_Urban/blob/main/data/tutorial_data/Maps/Population_Density_Urban_AtlanticCoast.png)
+
 # References
 
 [Paper describing the definition](http://ec.europa.eu/regional_policy/sources/docgener/work/2014_01_new_urban.pdf) (European Commission)  
